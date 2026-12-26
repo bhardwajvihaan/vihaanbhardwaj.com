@@ -27,7 +27,7 @@ a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
 h1,h2,p,ul,figure{margin:0;padding:0;font-weight:400}
 ul{list-style:none}
 img{display:block;width:100%;height:auto;object-fit:cover}
-p span{white-space:nowrap}
+p span,figcaption span{white-space:nowrap}
 
 header{position:absolute;z-index:1;top:0;left:0;width:50%;display:flex;align-items:baseline;justify-content:space-between;padding:clamp(26px,2.8vw,42px) var(--m) 0}
 h1{font-size:28px;line-height:1.3;white-space:nowrap}
@@ -47,7 +47,7 @@ nav a:hover{color:var(--ink)}
 .band{display:grid;grid-template-columns:repeat(4,1fr)}
 .band figure:first-child figcaption{padding-left:var(--m)}
 .band img{aspect-ratio:3/4;background:#4a4a4a}
-figcaption{padding:12px 20px 0 0;text-wrap:balance;font-size:15.5px;line-height:1.35;color:var(--soft)}
+figcaption{padding:12px 20px 0 0;text-wrap:balance;font-size:15px;line-height:1.35;color:var(--soft)}
 
 section{display:grid;grid-template-columns:1fr 3fr;padding-top:clamp(96px,9vw,144px)}
 section+section{padding-top:clamp(64px,5.6vw,90px)}
@@ -97,7 +97,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
 </header>
 <main>
 <div class="open">
- <img class="portrait" src="img/portrait.jpg" srcset="img/portrait-800.jpg 800w, img/portrait-1100.jpg 1100w, img/portrait.jpg 1545w" sizes="(max-width:760px) 100vw, 50vw" width="1545" height="2036" fetchpriority="high" alt="Vihaan writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf">
+ <img class="portrait" src="img/portrait.jpg" srcset="img/portrait-800.jpg 800w, img/portrait-1100.jpg 1100w, img/portrait.jpg 1545w" sizes="(max-width:760px) 100vw, 50vw" width="1545" height="2036" fetchpriority="high" alt="Vihaan Bhardwaj writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf">
  <div class="intro">
   <p class="lead">Few forces shape public health as profoundly&#8288;—yet as quietly&#8288;—as stigma. I am a health economics researcher and youth mental health advocate.</p>
   <p>My research examines how determinants such as discrimination and bias affect psychological well-being, and my policy work focuses on dismantling these barriers through both structural and attitudinal reform. Most recently, my efforts specifically center young men&#8288;—their mental health, its inextricable connection to stigma, and the mediating role of online platforms.</p>
@@ -106,10 +106,10 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
  </div>
 </div>
 <div class="band">
- <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading End the stigma and Mental health matters"><figcaption>Marching for mental health with SWEAR<br>District headquarters</figcaption></figure>
- <figure><img src="img/hearing.jpg" width="643" height="857" alt="Vihaan testifying at a microphone in a State Assembly hearing room"><figcaption>Testifying on young men’s online lives<br>State Assembly</figcaption></figure>
- <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan speaking at a California State Assembly podium"><figcaption>Advocating for the AB 1644 phone ban<br>State Capitol</figcaption></figure>
- <figure><img src="img/county.jpg" width="528" height="704" alt="Vihaan speaking into a microphone"><figcaption>Speaking on the lawsuit against Big Tech<br>San Diego County</figcaption></figure>
+ <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading “End the Stigma” and “Mental Health Matters” at the SWEAR March for Mental Health"><figcaption>SWEAR March for Mental Health<br>District Headquarters, <span>May 2026</span></figcaption></figure>
+ <figure><img src="img/hearing.jpg" width="643" height="857" alt="Vihaan Bhardwaj testifying at a California State Assembly hearing"><figcaption>State of Men Online Assembly Hearing<br>California State Capitol, <span>August 2026</span></figcaption></figure>
+ <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan Bhardwaj speaking at the California State Assembly podium"><figcaption>AB 1644 Phone Ban Press Conference<br>California State Capitol, <span>April 2026</span></figcaption></figure>
+ <figure><img src="img/county.jpg" width="528" height="704" alt="Vihaan Bhardwaj speaking at a San Diego County press conference"><figcaption>Big Tech Lawsuit Press Conference<br>San Diego County, <span>February 2025</span></figcaption></figure>
 </div>
 <section id="writing">
  <h2>Writing</h2>
