@@ -7,61 +7,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville&display=swap">
 <style>
-:root{color-scheme:light;--ink:#171411;--soft:#706b65;--line:#e4e0db;--g:clamp(40px,6.4vw,104px)}
+:root{color-scheme:light;--ink:#161514;--soft:#6a6764;--m:clamp(24px,3.9vw,60px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0 auto;max-width:1320px;padding:0 clamp(24px,4.4vw,64px);background:#fff;color:var(--ink);font:400 16px/1.68 "Libre Caslon Text",Georgia,serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{position:relative;margin:0 auto;max-width:1600px;background:#fff;color:var(--ink);font:400 17px/1.6 "Baskervville",Baskerville,Georgia,serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
-header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 28px;padding:clamp(26px,3vw,44px) 0 clamp(26px,3vw,44px)}
-h1{margin:0;font:400 27px/1.2 "Libre Caslon Display",Georgia,serif;letter-spacing:-.005em}
-nav{display:flex;gap:26px;font-size:15px}
-nav a{padding:8px 0;color:var(--soft);transition:color .25s}
-nav a:hover{color:var(--ink)}
-figure{margin:0}
-img{display:block;width:100%;height:auto}
-figcaption{margin-top:10px;font-size:13px;line-height:1.45;color:var(--soft)}
-main{--h:min(calc(100vh - 148px),58vw,744px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--g);align-items:start}
-.open{display:flex;flex-direction:column;justify-content:flex-end;min-height:var(--h)}
-.open p{margin:0 0 1.25em;max-width:31em;text-wrap:pretty}
-.open p:last-child{margin:0}
-.open .lead{max-width:19em;margin-bottom:1.35em;font:400 clamp(23px,2.05vw,29px)/1.42 "Libre Caslon Display",Georgia,serif}
-.photos{position:sticky;top:calc((100vh - var(--h))/2 - 8px);height:var(--h)}
-.photos figure{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease}
-.photos .on{opacity:1}
-.photos img{height:100%;object-fit:cover;object-position:50% 40%}
-.photos [data-name=portrait] img{object-position:58% 62%}
-.in{margin-bottom:44px}
-.mid{margin:30px 0 44px}
-.js .in{display:none}
-section{padding-top:clamp(120px,24vh,230px);scroll-margin-top:-60px}
-h2{margin:0 0 14px;font-size:15px;font-weight:400;line-height:1.4;color:var(--soft)}
-ul{list-style:none;margin:0;padding:0}
-li{padding:22px 0 24px;border-top:1px solid var(--line)}
-li a{font:400 25px/1.2 "Libre Caslon Display",Georgia,serif;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1px no-repeat;transition:background-size .35s}
-li a:hover{background-size:100% 1px}
-li p{margin:8px 0 0;max-width:33em;font-size:15px;line-height:1.62;color:var(--soft);text-wrap:pretty}
+h1,h2,p,ul,figure{margin:0;padding:0;font-weight:400}
+ul{list-style:none}
+img{display:block;width:100%;height:auto;object-fit:cover}
 p span{white-space:nowrap}
-footer{padding:clamp(80px,9vw,136px) 0 48px;font-size:15px;color:var(--soft);overflow-wrap:anywhere}
-@media(max-width:1000px){.photos{top:32px}}
-@media(max-width:700px){
- main{display:flex;flex-direction:column;gap:36px;align-items:stretch}
- .photos{order:-1;position:static;height:auto}
- .photos figure{display:none}
- .photos .on{display:block;position:static;opacity:1}
- .photos [data-name=portrait]{display:block;position:static;opacity:1}
- .photos [data-name=portrait]~figure{display:none}
- .photos img{height:auto;aspect-ratio:4/5}
- .open{min-height:0}
- .open .lead{font-size:24px}
- .js .in,.in{display:block}
- section{padding-top:84px;scroll-margin-top:-40px}
+
+header{position:absolute;z-index:1;top:0;left:0;width:50%;display:flex;align-items:baseline;justify-content:space-between;padding:clamp(26px,2.8vw,42px) var(--m) 0}
+h1{font-size:22px;line-height:1.3;white-space:nowrap}
+nav{display:flex;gap:24px;font-size:16px;color:var(--soft)}
+nav a{padding:8px 0;transition:color .2s}
+nav a:hover{color:var(--ink)}
+
+.open{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(620px,88vh,940px)}
+.open{position:relative}
+.portrait{position:absolute;top:0;right:0;width:50%;height:100%;object-position:50% 78%}
+.intro{align-self:end;padding:112px var(--m) clamp(40px,4vw,60px)}
+.intro p{max-width:35em}
+.intro p+p{margin-top:1em}
+.intro .lead{max-width:none;text-wrap:balance;font-size:clamp(25px,2.08vw,32px);line-height:1.36;letter-spacing:-.008em}
+.intro .lead+p{margin-top:1.5em}
+
+.band{display:grid;grid-template-columns:repeat(4,1fr)}
+.band img{aspect-ratio:3/4}
+figcaption{padding:12px 20px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+
+section{display:grid;grid-template-columns:1fr 3fr;padding-top:clamp(96px,9vw,144px)}
+section+section{padding-top:clamp(64px,5.6vw,90px)}
+h2{padding-left:var(--m);font-size:17px;line-height:32px;color:var(--soft)}
+li{display:grid;grid-template-columns:1fr 2fr}
+li+li{margin-top:36px}
+li a{justify-self:start;font-size:24px;line-height:32px;text-decoration:underline #cbc8c4 1px;text-underline-offset:6px;transition:text-decoration-color .2s}
+li a:hover{text-decoration-color:currentColor}
+li p{padding:4px var(--m) 0 0;max-width:37em;text-wrap:balance}
+footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--soft);overflow-wrap:anywhere}
+
+@media(max-width:1100px){
+ header{display:block}
+ nav{margin-top:2px}
+ .intro{padding-top:150px}
+ section{grid-template-columns:1fr}
+ h2{padding:0 0 20px var(--m)}
+ li{grid-template-columns:1fr 1fr}
+ li a{margin-left:var(--m)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,.photos figure{transition:none!important}}
+@media(max-width:760px){
+ header{position:static;width:auto;padding:20px 24px 14px}
+ .open{display:block;min-height:0}
+ .portrait{position:static;width:100%;height:auto;aspect-ratio:4/5}
+ .intro{padding:32px 24px 56px}
+ .intro .lead{font-size:25px}
+ .band{grid-template-columns:1fr 1fr}
+ figcaption{display:none}
+ section,section+section{padding-top:64px}
+ h2{padding:0 24px 18px}
+ li{display:block;padding:0 24px}
+ li+li{margin-top:30px}
+ li a{margin:0}
+ li p{padding:4px 0 0}
+ footer{padding:80px 24px 36px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none!important}}
 </style>
-<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header>
@@ -69,64 +83,40 @@ footer{padding:clamp(80px,9vw,136px) 0 48px;font-size:15px;color:var(--soft);ove
  <nav><a href="#writing">Writing</a><a href="#press">Press</a><a href="https://www.linkedin.com/in/vihaan-bhardwaj-388738260">LinkedIn</a></nav>
 </header>
 <main>
-<div class="text">
- <div class="open" data-photo="portrait">
+<div class="open">
+ <img class="portrait" src="img/portrait.jpg" width="1545" height="2036" fetchpriority="high" alt="Vihaan writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf">
+ <div class="intro">
   <p class="lead">Few forces shape public health as profoundly&#8288;—yet as quietly&#8288;—as stigma. I am a health economics researcher and youth mental health advocate.</p>
   <p>My research examines how determinants such as discrimination and bias affect psychological well-being, and my policy work focuses on dismantling these barriers through both structural and attitudinal reform. Most recently, my efforts specifically center young men&#8288;—their mental health, its inextricable connection to stigma, and the mediating role of online platforms.</p>
   <p>My advocacy has taken me from my local school district to the California State Capitol, and into national and international media.</p>
   <p>I am a senior at Mt. Everest Academy and am earning an associate degree in applied mathematics at San Diego Mesa College.</p>
  </div>
- <section id="writing" data-photo="capitol">
-  <figure class="in"><img src="img/capitol.jpg" width="615" height="820" loading="lazy" alt="Vihaan speaking at a California State Assembly podium"><figcaption>State Capitol, Sacramento</figcaption></figure>
-  <h2>Writing</h2>
-  <ul>
-   <li><a href="https://capitolweekly.net/a-new-bill-might-finally-online-protections-work/">Capitol Weekly</a><p>My op-ed on how California’s Digital Age Assurance Act (AB 1043) closes the loophole that lets tech companies avoid protecting kids online.</p></li>
-   <li><a href="https://digitalwellnesslab.org/articles/you-locked-the-phone-but-forgot-to-unlock-the-classroom/">The Digital Wellness Lab</a><p>My Teen Voices commentary for Boston Children’s Hospital: a phone ban is only half a policy unless schools also fix the classrooms students return to.</p></li>
-  </ul>
- </section>
- <section id="press" data-photo="posters">
-  <figure class="in"><img src="img/posters.jpg" width="768" height="1024" loading="lazy" alt="Hand-lettered posters reading End the stigma and Mental health matters"></figure>
-  <h2>Press</h2>
-  <ul>
-   <li><a href="https://www.theguardian.com/us-news/2026/aug/13/us-school-phone-bans">The Guardian</a><p>On why school phone bans need to come with material offline support for students, as GENup’s Co-Chief of <span>K-12</span> Policy.</p></li>
-   <li><a href="https://www.latimes.com/california/story/2026-07-21/school-districts-social-media-lawsuits-mental-health">Los Angeles Times</a><p>On how Instagram’s acne content affected me at 12, and why districts should train counselors, not just hire them, as they sue social media companies.</p></li>
-   <li><a href="https://www.kqed.org/science/2001615/california-teens-dont-want-to-hide-behind-screens-they-want-more-places-to-belong">KQED</a><p>On why I deleted my social media accounts, and how offline spaces like my local library give me a sense of belonging.</p></li>
-  </ul>
-  <figure class="in mid"><img src="img/county.jpg" width="594" height="792" loading="lazy" alt="Vihaan speaking into a microphone"><figcaption>San Diego County press conference</figcaption></figure>
-  <ul>
-   <li data-photo="county"><a href="https://www.nbcsandiego.com/news/local/san-diego-unified-attendance-rates-climb-to-best-since-pandemic/3923007/">NBC 7 San Diego</a><p>On how poor mental health and chronic absenteeism feed each other, as Vice-Chair of SWEAR, San Diego Unified’s student mental health committee.</p></li>
-   <li><a href="https://www.kpbs.org/news/health/2025/02/06/san-diego-county-sues-popular-social-media-platforms">KPBS</a><p>On youth mental health harms, speaking for students at San Diego County’s press conference announcing its lawsuit against five major social media platforms.</p></li>
-   <li><a href="https://edsource.org/2026/teens-using-ai-mental-health/765785">EdSource</a><p>On how I turned to AI chatbots for emotional support, and why I realized a therapist would have served me better.</p></li>
-  </ul>
- </section>
 </div>
-<div class="photos">
- <figure class="on" data-name="portrait"><img src="img/portrait.jpg" width="1545" height="2036" alt="Vihaan writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf"></figure>
- <figure data-name="capitol" aria-hidden="true"><img src="img/capitol.jpg" width="615" height="820" loading="lazy" alt="Vihaan speaking at a California State Assembly podium"><figcaption>State Capitol, Sacramento</figcaption></figure>
- <figure data-name="posters" aria-hidden="true"><img src="img/posters.jpg" width="768" height="1024" loading="lazy" alt="Hand-lettered posters reading End the stigma and Mental health matters"></figure>
- <figure data-name="county" aria-hidden="true"><img src="img/county.jpg" width="594" height="792" loading="lazy" alt="Vihaan speaking into a microphone"><figcaption>San Diego County press conference</figcaption></figure>
+<div class="band">
+ <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading End the stigma and Mental health matters"></figure>
+ <figure><img src="img/hearing.jpg" width="643" height="857" alt="Vihaan testifying at a microphone in a State Assembly hearing room"><figcaption>State Assembly hearing on young men</figcaption></figure>
+ <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan speaking at a California State Assembly podium"><figcaption>State Capitol, Sacramento</figcaption></figure>
+ <figure><img src="img/county.jpg" width="528" height="704" alt="Vihaan speaking into a microphone"><figcaption>San Diego County press conference</figcaption></figure>
 </div>
+<section id="writing">
+ <h2>Writing</h2>
+ <ul>
+  <li><a href="https://capitolweekly.net/a-new-bill-might-finally-online-protections-work/">Capitol Weekly</a><p>My op-ed on how California’s Digital Age Assurance Act (AB 1043) closes the loophole that lets tech companies avoid protecting kids online.</p></li>
+  <li><a href="https://digitalwellnesslab.org/articles/you-locked-the-phone-but-forgot-to-unlock-the-classroom/">The Digital Wellness Lab</a><p>My Teen Voices commentary for Boston Children’s Hospital: a phone ban is only half a policy unless schools also fix the classrooms students return to.</p></li>
+ </ul>
+</section>
+<section id="press">
+ <h2>Press</h2>
+ <ul>
+  <li><a href="https://www.theguardian.com/us-news/2026/aug/13/us-school-phone-bans">The Guardian</a><p>On why school phone bans need to come with material offline support for students, as GENup’s Co-Chief of <span>K-12</span> Policy.</p></li>
+  <li><a href="https://www.latimes.com/california/story/2026-07-21/school-districts-social-media-lawsuits-mental-health">Los Angeles Times</a><p>On how Instagram’s acne content affected me at 12, and why districts should train counselors, not just hire them, as they sue social media companies.</p></li>
+  <li><a href="https://www.kqed.org/science/2001615/california-teens-dont-want-to-hide-behind-screens-they-want-more-places-to-belong">KQED</a><p>On why I deleted my social media accounts, and how offline spaces like my local library give me a sense of belonging.</p></li>
+  <li><a href="https://www.nbcsandiego.com/news/local/san-diego-unified-attendance-rates-climb-to-best-since-pandemic/3923007/">NBC 7 San Diego</a><p>On how poor mental health and chronic absenteeism feed each other, as Vice-Chair of SWEAR, San Diego Unified’s student mental health committee.</p></li>
+  <li><a href="https://www.kpbs.org/news/health/2025/02/06/san-diego-county-sues-popular-social-media-platforms">KPBS</a><p>On youth mental health harms, speaking for students at San Diego County’s press conference announcing its lawsuit against five major social media platforms.</p></li>
+  <li><a href="https://edsource.org/2026/teens-using-ai-mental-health/765785">EdSource</a><p>On how I turned to AI chatbots for emotional support, and why I realized a therapist would have served me better.</p></li>
+ </ul>
+</section>
 </main>
 <footer>vbhardwaj [at] student [dot] sdccd [dot] edu</footer>
-<script>
-{
-  // As each part of the text reaches the middle of the window, fade to its photograph.
-  const marks = [...document.querySelectorAll('[data-photo]')];
-  const photos = [...document.querySelectorAll('.photos figure')];
-  const show = () => {
-    let name = 'portrait';
-    for (const m of marks) if (m.getBoundingClientRect().top < innerHeight * .42) name = m.dataset.photo;
-    for (const p of photos) {
-      const on = p.dataset.name === name;
-      p.classList.toggle('on', on);
-      p.setAttribute('aria-hidden', !on);
-    }
-  };
-  for (const i of document.querySelectorAll('.photos img')) i.loading = 'eager';
-  addEventListener('scroll', show, {passive: true});
-  addEventListener('resize', show);
-  show();
-}
-</script>
 </body>
 </html>
