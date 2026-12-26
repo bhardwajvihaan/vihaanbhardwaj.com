@@ -5,6 +5,15 @@
 <title>Vihaan Bhardwaj</title>
 <meta name="description" content="Vihaan Bhardwaj is a health economics researcher and youth mental health advocate in San Diego.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vihaan Bhardwaj">
+<meta property="og:description" content="Health economics researcher and youth mental health advocate in San Diego.">
+<meta property="og:url" content="https://vihaanbhardwaj.com/">
+<meta property="og:image" content="https://vihaanbhardwaj.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161514'/%3E%3Ctext x='16' y='23' font-family='Baskerville,Georgia,serif' font-size='21' fill='%23fff' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville&display=swap">
@@ -28,7 +37,7 @@ nav a:hover{color:var(--ink)}
 
 .open{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(620px,88vh,940px)}
 .open{position:relative}
-.portrait{position:absolute;top:0;right:0;width:50%;height:100%;object-position:50% 78%}
+.portrait{position:absolute;top:0;right:0;width:50%;height:100%;object-position:50% 78%;background:#595552}
 .intro{align-self:end;padding:112px var(--m) clamp(40px,4vw,60px)}
 .intro p{max-width:35em}
 .intro p+p{margin-top:1em}
@@ -37,7 +46,7 @@ nav a:hover{color:var(--ink)}
 
 .band{display:grid;grid-template-columns:repeat(4,1fr)}
 .band figure:first-child figcaption{padding-left:var(--m)}
-.band img{aspect-ratio:3/4}
+.band img{aspect-ratio:3/4;background:#4a4a4a}
 figcaption{padding:12px 20px 0 0;text-wrap:balance;font-size:14px;line-height:1.4;color:var(--soft)}
 
 section{display:grid;grid-template-columns:1fr 3fr;padding-top:clamp(96px,9vw,144px)}
@@ -47,11 +56,12 @@ li{display:grid;grid-template-columns:1fr 2fr}
 li+li{margin-top:36px}
 li a{justify-self:start;font-size:24px;line-height:32px;text-decoration:underline #cbc8c4 1px;text-underline-offset:6px;transition:text-decoration-color .2s}
 li a:hover{text-decoration-color:currentColor}
-li p{padding:4px var(--m) 0 0;max-width:37em;text-wrap:balance}
+li p{padding:4px var(--m) 0 0;max-width:43em;text-wrap:balance}
 footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--soft);overflow-wrap:anywhere}
 
 @media(max-width:1100px){
  header{display:block}
+ .portrait{object-position:64% 78%}
  nav{margin-top:2px}
  .intro{padding-top:150px}
  section{grid-template-columns:1fr}
@@ -87,7 +97,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--so
 </header>
 <main>
 <div class="open">
- <img class="portrait" src="img/portrait.jpg" width="1545" height="2036" fetchpriority="high" alt="Vihaan writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf">
+ <img class="portrait" src="img/portrait.jpg" srcset="img/portrait-800.jpg 800w, img/portrait-1100.jpg 1100w, img/portrait.jpg 1545w" sizes="(max-width:760px) 100vw, 50vw" width="1545" height="2036" fetchpriority="high" alt="Vihaan writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf">
  <div class="intro">
   <p class="lead">Few forces shape public health as profoundly&#8288;—yet as quietly&#8288;—as stigma. I am a health economics researcher and youth mental health advocate.</p>
   <p>My research examines how determinants such as discrimination and bias affect psychological well-being, and my policy work focuses on dismantling these barriers through both structural and attitudinal reform. Most recently, my efforts specifically center young men&#8288;—their mental health, its inextricable connection to stigma, and the mediating role of online platforms.</p>
@@ -96,26 +106,26 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--so
  </div>
 </div>
 <div class="band">
- <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading End the stigma and Mental health matters"><figcaption>SWEAR March for Mental Health, district headquarters</figcaption></figure>
- <figure><img src="img/hearing.jpg" width="643" height="857" alt="Vihaan testifying at a microphone in a State Assembly hearing room"><figcaption>State Assembly hearing on young men</figcaption></figure>
- <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan speaking at a California State Assembly podium"><figcaption>Advocating for the AB 1644 phone ban, State Capitol</figcaption></figure>
- <figure><img src="img/county.jpg" width="528" height="704" alt="Vihaan speaking into a microphone"><figcaption>San Diego County press conference</figcaption></figure>
+ <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading End the stigma and Mental health matters"><figcaption>Marching for mental health with SWEAR<br>District headquarters</figcaption></figure>
+ <figure><img src="img/hearing.jpg" width="643" height="857" alt="Vihaan testifying at a microphone in a State Assembly hearing room"><figcaption>Testifying on young men’s online lives<br>State Assembly</figcaption></figure>
+ <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan speaking at a California State Assembly podium"><figcaption>Advocating for the AB 1644 phone ban<br>State Capitol</figcaption></figure>
+ <figure><img src="img/county.jpg" width="528" height="704" alt="Vihaan speaking into a microphone"><figcaption>Speaking on the lawsuit against Big Tech<br>San Diego County</figcaption></figure>
 </div>
 <section id="writing">
  <h2>Writing</h2>
  <ul>
-  <li><a href="https://capitolweekly.net/a-new-bill-might-finally-online-protections-work/">Capitol Weekly</a><p>My op-ed on how California’s Digital Age Assurance Act (AB 1043) closes the loophole that lets tech companies avoid protecting kids online.</p></li>
-  <li><a href="https://digitalwellnesslab.org/articles/you-locked-the-phone-but-forgot-to-unlock-the-classroom/">The Digital Wellness Lab</a><p>My Teen Voices commentary for Boston Children’s Hospital: a phone ban is only half a policy unless schools also fix the classrooms students return to.</p></li>
+  <li><a href="https://capitolweekly.net/a-new-bill-might-finally-online-protections-work/">Capitol Weekly</a><p>My op-ed on how California’s Digital Age Assurance Act <span>(AB 1043)</span> closes the loophole that lets tech companies avoid protecting kids online.</p></li>
+  <li><a href="https://digitalwellnesslab.org/articles/you-locked-the-phone-but-forgot-to-unlock-the-classroom/">The Digital Wellness Lab</a><p>My Teen Voices commentary for Boston Children’s Hospital on why a phone ban is only half a policy unless schools also fix the classrooms students return to.</p></li>
  </ul>
 </section>
 <section id="press">
  <h2>Press</h2>
  <ul>
-  <li><a href="https://www.theguardian.com/us-news/2026/aug/13/us-school-phone-bans">The Guardian</a><p>On why school phone bans need to come with material offline support for students, as GENup’s Co-Chief of <span>K-12</span> Policy.</p></li>
+  <li><a href="https://www.theguardian.com/us-news/2026/aug/13/us-school-phone-bans">The Guardian</a><p>On why school phone bans need to come with material offline support for students, speaking as GENup’s Co-Chief of <span>K-12</span> Policy.</p></li>
   <li><a href="https://www.latimes.com/california/story/2026-07-21/school-districts-social-media-lawsuits-mental-health">Los Angeles Times</a><p>On how Instagram’s acne content affected me at 12, and why districts should train counselors, not just hire them, as they sue social media companies.</p></li>
   <li><a href="https://www.kqed.org/science/2001615/california-teens-dont-want-to-hide-behind-screens-they-want-more-places-to-belong">KQED</a><p>On why I deleted my social media accounts, and how offline spaces like my local library give me a sense of belonging.</p></li>
-  <li><a href="https://www.nbcsandiego.com/news/local/san-diego-unified-attendance-rates-climb-to-best-since-pandemic/3923007/">NBC 7 San Diego</a><p>On how poor mental health and chronic absenteeism feed each other, as Vice-Chair of SWEAR, San Diego Unified’s student mental health committee.</p></li>
-  <li><a href="https://www.kpbs.org/news/health/2025/02/06/san-diego-county-sues-popular-social-media-platforms">KPBS</a><p>On youth mental health harms, speaking for students at San Diego County’s press conference announcing its lawsuit against five major social media platforms.</p></li>
+  <li><a href="https://www.nbcsandiego.com/news/local/san-diego-unified-attendance-rates-climb-to-best-since-pandemic/3923007/">NBC 7 San Diego</a><p>On how poor mental health and chronic absenteeism feed each other, speaking as <span>Vice-Chair</span> of SWEAR, <span>San Diego</span> Unified’s student mental health committee.</p></li>
+  <li><a href="https://www.kpbs.org/news/health/2025/02/06/san-diego-county-sues-popular-social-media-platforms">KPBS</a><p>On how social media harms youth mental health, speaking for students at <span>San Diego</span> County’s press conference announcing its lawsuit against five major platforms.</p></li>
   <li><a href="https://edsource.org/2026/teens-using-ai-mental-health/765785">EdSource</a><p>On how I turned to AI chatbots for emotional support, and why I realized a therapist would have served me better.</p></li>
  </ul>
 </section>
