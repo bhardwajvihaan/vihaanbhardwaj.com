@@ -63,6 +63,11 @@ li+li{margin-top:36px}
 li a{justify-self:start;font-size:26px;line-height:32px;text-decoration:underline #cbc8c4 1px;text-underline-offset:6px;transition:text-decoration-color .2s}
 li a:hover{text-decoration-color:currentColor}
 li p{padding:4px var(--m) 0 0;max-width:none;text-wrap:balance}
+@media(hover:hover) and (min-width:761px){
+ li{transition:opacity .35s ease}
+ li+li{margin-top:0;padding-top:36px}
+ body:has(li:hover) li:not(:hover){opacity:.36}
+}
 footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--soft);overflow-wrap:anywhere}
 
 @media(max-width:1240px){
@@ -98,7 +103,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
  footer{padding:80px 24px 36px}
 }
 @media(max-width:360px){h1{font-size:26px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,.ph::after{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,li,.ph::after{transition:none!important}}
 </style>
 </head>
 <body>
