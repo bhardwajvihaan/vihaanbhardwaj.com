@@ -118,14 +118,20 @@ figcaption{font-size:16px}
  li+li{margin-top:18px}
  li p{line-height:28px}
 }
+@media(min-width:761px){
+ .open{min-height:0;align-content:center;padding-block:clamp(72px,9.2vw,152px)}
+ header{position:static;display:block;grid-column:1;width:auto;padding:0 var(--m)}
+ .intro{grid-column:1;align-self:start;padding:30px var(--m) 0}
+ .intro p,.intro .lead{max-width:30em}
+}
 </style>
 </head>
 <body>
+<main>
+<div class="open">
 <header>
  <h1>Vihaan Kayan Bhardwaj</h1>
 </header>
-<main>
-<div class="open">
  <img class="portrait" src="img/angkor.jpg" srcset="img/angkor-800.jpg 800w, img/angkor-1100.jpg 1100w, img/angkor.jpg 1310w" sizes="(max-width:760px) 100vw, 50vw" width="1310" height="1283" fetchpriority="high" alt="Vihaan Bhardwaj beside carved stone columns at Angkor, in a white shirt and checked scarf">
  <div class="intro">
   <p class="lead">Few forces shape public health as profoundly, yet as quietly, as stigma. I am a health economics researcher and youth mental health advocate.</p>
