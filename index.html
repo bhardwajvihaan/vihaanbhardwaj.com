@@ -13,7 +13,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161514'/%3E%3Ctext x='16' y='23' font-family='Baskerville,Georgia,serif' font-size='21' fill='%23fff' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Epath{fill:%23161514}@media(prefers-color-scheme:dark){path{fill:%23fff}}%3C/style%3E%3Cpath transform='translate(0.22 29.32) scale(0.0391 -0.0391)' d='M679 709 768 711Q787 711 787 697Q787 686 765 676Q756 672 744 659Q732 646 723 625L500 117Q476 63 459 22Q442 -20 439 -25Q436 -30 431 -30Q413 -30 386 37Q360 104 302 229Q245 354 214 424Q183 494 170 527Q156 560 144 586Q126 629 111 646Q96 662 78 670Q59 678 48 678Q20 676 20 696Q20 710 48 710L158 706L223 708Q246 708 251 706Q256 704 256 698Q256 691 246 686Q215 670 215 654Q215 637 218 624Q222 610 234 582Q246 554 258 526Q271 498 300 436Q328 373 355 312Q439 119 455 119Q460 119 512 240Q565 361 616 493Q667 625 667 645Q667 665 656 674Q644 682 631 684Q595 688 595 700Q595 707 598 708Q602 710 616 710Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&display=swap">
@@ -37,7 +37,7 @@ nav a:hover{color:var(--ink)}
 
 .open{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(620px,88vh,940px)}
 .open{position:relative}
-.portrait{position:absolute;top:0;right:0;width:50%;height:100%;object-position:50% 78%;background:#595552}
+.portrait{position:absolute;top:0;right:0;width:50%;height:100%;object-position:70% 100%;background:#595552}
 .intro{align-self:end;padding:112px var(--m) clamp(40px,4vw,60px)}
 .intro p{max-width:35em;text-wrap:pretty}
 .intro p+p{margin-top:1em}
@@ -65,7 +65,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
  .intro{padding-top:150px}
 }
 @media(max-width:1100px){
- .portrait{object-position:64% 78%}
+ .portrait{object-position:20% 100%}
  section{grid-template-columns:1fr}
  h2{padding:0 0 20px var(--m)}
  li{grid-template-columns:1fr 1fr}
@@ -74,7 +74,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
 @media(max-width:760px){
  header{position:static;width:auto;padding:20px 24px 14px}
  .open{display:block;min-height:0}
- .portrait{position:static;width:100%;height:auto;aspect-ratio:4/5}
+ .portrait{position:static;object-position:35% 100%;width:100%;height:auto;aspect-ratio:4/5}
  .intro{padding:32px 24px 56px}
  .intro .lead{font-size:27px}
  .band{grid-template-columns:1fr 1fr}
@@ -100,7 +100,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
 </header>
 <main>
 <div class="open">
- <img class="portrait" src="img/portrait.jpg" srcset="img/portrait-800.jpg 800w, img/portrait-1100.jpg 1100w, img/portrait.jpg 1545w" sizes="(max-width:760px) 100vw, 50vw" width="1545" height="2036" fetchpriority="high" alt="Vihaan Bhardwaj writing in a notebook beside carved stone columns at Angkor, in a white shirt and checked scarf">
+ <img class="portrait" src="img/angkor.jpg" srcset="img/angkor-800.jpg 800w, img/angkor-1100.jpg 1100w, img/angkor.jpg 1310w" sizes="(max-width:760px) 100vw, 50vw" width="1310" height="1283" fetchpriority="high" alt="Vihaan Bhardwaj beside carved stone columns at Angkor, in a white shirt and checked scarf">
  <div class="intro">
   <p class="lead">Few forces shape public health as profoundly&#8288;—yet as quietly&#8288;—as stigma. I am a health economics researcher and youth mental health advocate.</p>
   <p>My research examines how determinants such as discrimination and bias affect psychological well-being, and my policy work focuses on dismantling these barriers through both structural and attitudinal reform. Most recently, my efforts specifically center young men&#8288;—their mental health, its inextricable connection to stigma, and the mediating role of online platforms.</p>
