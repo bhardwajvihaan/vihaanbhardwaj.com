@@ -36,8 +36,9 @@ nav a:hover{color:var(--ink)}
 .intro .lead+p{margin-top:1.5em}
 
 .band{display:grid;grid-template-columns:repeat(4,1fr)}
+.band figure:first-child figcaption{padding-left:var(--m)}
 .band img{aspect-ratio:3/4}
-figcaption{padding:12px 20px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+figcaption{padding:12px 20px 0 0;text-wrap:balance;font-size:14px;line-height:1.4;color:var(--soft)}
 
 section{display:grid;grid-template-columns:1fr 3fr;padding-top:clamp(96px,9vw,144px)}
 section+section{padding-top:clamp(64px,5.6vw,90px)}
@@ -65,8 +66,10 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--so
  .intro{padding:32px 24px 56px}
  .intro .lead{font-size:25px}
  .band{grid-template-columns:1fr 1fr}
- figcaption{display:none}
- section,section+section{padding-top:64px}
+ figcaption,.band figure:first-child figcaption{padding:10px 10px 22px 24px;font-size:13px}
+ .band figure:nth-child(even) figcaption{padding:10px 24px 22px 0}
+ section{padding-top:42px}
+ section+section{padding-top:64px}
  h2{padding:0 24px 18px}
  li{display:block;padding:0 24px}
  li+li{margin-top:30px}
@@ -89,13 +92,13 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--so
   <p class="lead">Few forces shape public health as profoundly&#8288;—yet as quietly&#8288;—as stigma. I am a health economics researcher and youth mental health advocate.</p>
   <p>My research examines how determinants such as discrimination and bias affect psychological well-being, and my policy work focuses on dismantling these barriers through both structural and attitudinal reform. Most recently, my efforts specifically center young men&#8288;—their mental health, its inextricable connection to stigma, and the mediating role of online platforms.</p>
   <p>My advocacy has taken me from my local school district to the California State Capitol, and into national and international media.</p>
-  <p>I am a senior at Mt. Everest Academy and am earning an associate degree in applied mathematics at San Diego Mesa College.</p>
+  <p>I am a senior at Mt. Everest Academy and am earning an associate degree in Applied Mathematics at San Diego Mesa College.</p>
  </div>
 </div>
 <div class="band">
- <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading End the stigma and Mental health matters"></figure>
+ <figure><img src="img/posters.jpg" width="768" height="1024" alt="Hand-lettered posters reading End the stigma and Mental health matters"><figcaption>SWEAR March for Mental Health, district headquarters</figcaption></figure>
  <figure><img src="img/hearing.jpg" width="643" height="857" alt="Vihaan testifying at a microphone in a State Assembly hearing room"><figcaption>State Assembly hearing on young men</figcaption></figure>
- <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan speaking at a California State Assembly podium"><figcaption>State Capitol, Sacramento</figcaption></figure>
+ <figure><img src="img/capitol.jpg" width="522" height="696" alt="Vihaan speaking at a California State Assembly podium"><figcaption>Advocating for the AB 1644 phone ban, State Capitol</figcaption></figure>
  <figure><img src="img/county.jpg" width="528" height="704" alt="Vihaan speaking into a microphone"><figcaption>San Diego County press conference</figcaption></figure>
 </div>
 <section id="writing">
