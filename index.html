@@ -59,11 +59,13 @@ li a:hover{text-decoration-color:currentColor}
 li p{padding:4px var(--m) 0 0;max-width:none;text-wrap:balance}
 footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--soft);overflow-wrap:anywhere}
 
-@media(max-width:1100px){
+@media(max-width:1240px){
  header{display:block}
- .portrait{object-position:64% 78%}
  nav{margin-top:2px}
  .intro{padding-top:150px}
+}
+@media(max-width:1100px){
+ .portrait{object-position:64% 78%}
  section{grid-template-columns:1fr}
  h2{padding:0 0 20px var(--m)}
  li{grid-template-columns:1fr 1fr}
@@ -87,6 +89,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--
  li p{padding:4px 0 0}
  footer{padding:80px 24px 36px}
 }
+@media(max-width:360px){h1{font-size:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none!important}}
 </style>
 </head>
