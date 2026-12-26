@@ -16,12 +16,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161514'/%3E%3Ctext x='16' y='23' font-family='Baskerville,Georgia,serif' font-size='21' fill='%23fff' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy&display=swap">
 <style>
 :root{color-scheme:light;--ink:#161514;--soft:#6a6764;--m:clamp(24px,3.9vw,60px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{position:relative;margin:0 auto;max-width:1600px;background:#fff;color:var(--ink);font:400 17px/1.6 "Baskervville",Baskerville,Georgia,serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{position:relative;margin:0 auto;max-width:1600px;background:#fff;color:var(--ink);font:400 18px/1.54 "Sorts Mill Goudy","Goudy Old Style",Georgia,serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
 h1,h2,p,ul,figure{margin:0;padding:0;font-weight:400}
@@ -30,8 +30,8 @@ img{display:block;width:100%;height:auto;object-fit:cover}
 p span{white-space:nowrap}
 
 header{position:absolute;z-index:1;top:0;left:0;width:50%;display:flex;align-items:baseline;justify-content:space-between;padding:clamp(26px,2.8vw,42px) var(--m) 0}
-h1{font-size:26px;line-height:1.3;white-space:nowrap}
-nav{display:flex;gap:24px;font-size:16px;color:var(--soft)}
+h1{font-size:28px;line-height:1.3;white-space:nowrap}
+nav{display:flex;gap:24px;font-size:17px;color:var(--soft)}
 nav a{padding:8px 0;transition:color .2s}
 nav a:hover{color:var(--ink)}
 
@@ -39,25 +39,25 @@ nav a:hover{color:var(--ink)}
 .open{position:relative}
 .portrait{position:absolute;top:0;right:0;width:50%;height:100%;object-position:50% 78%;background:#595552}
 .intro{align-self:end;padding:112px var(--m) clamp(40px,4vw,60px)}
-.intro p{max-width:35em}
+.intro p{max-width:35em;text-wrap:pretty}
 .intro p+p{margin-top:1em}
-.intro .lead{max-width:none;text-wrap:balance;font-size:clamp(25px,2.08vw,32px);line-height:1.36;letter-spacing:-.008em}
+.intro .lead{max-width:none;text-wrap:balance;font-size:clamp(26px,2.2vw,34px);line-height:1.36;letter-spacing:-.008em}
 .intro .lead+p{margin-top:1.5em}
 
 .band{display:grid;grid-template-columns:repeat(4,1fr)}
 .band figure:first-child figcaption{padding-left:var(--m)}
 .band img{aspect-ratio:3/4;background:#4a4a4a}
-figcaption{padding:12px 20px 0 0;text-wrap:balance;font-size:14px;line-height:1.4;color:var(--soft)}
+figcaption{padding:12px 20px 0 0;text-wrap:balance;font-size:15.5px;line-height:1.35;color:var(--soft)}
 
 section{display:grid;grid-template-columns:1fr 3fr;padding-top:clamp(96px,9vw,144px)}
 section+section{padding-top:clamp(64px,5.6vw,90px)}
-h2{padding-left:var(--m);font-size:17px;line-height:32px;color:var(--soft)}
+h2{padding-left:var(--m);font-size:18px;line-height:32px;color:var(--soft)}
 li{display:grid;grid-template-columns:1fr 2fr}
 li+li{margin-top:36px}
-li a{justify-self:start;font-size:24px;line-height:32px;text-decoration:underline #cbc8c4 1px;text-underline-offset:6px;transition:text-decoration-color .2s}
+li a{justify-self:start;font-size:26px;line-height:32px;text-decoration:underline #cbc8c4 1px;text-underline-offset:6px;transition:text-decoration-color .2s}
 li a:hover{text-decoration-color:currentColor}
-li p{padding:4px var(--m) 0 0;max-width:43em;text-wrap:balance}
-footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--soft);overflow-wrap:anywhere}
+li p{padding:4px var(--m) 0 0;max-width:none;text-wrap:balance}
+footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:17.5px;color:var(--soft);overflow-wrap:anywhere}
 
 @media(max-width:1100px){
  header{display:block}
@@ -74,9 +74,9 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--so
  .open{display:block;min-height:0}
  .portrait{position:static;width:100%;height:auto;aspect-ratio:4/5}
  .intro{padding:32px 24px 56px}
- .intro .lead{font-size:25px}
+ .intro .lead{font-size:27px}
  .band{grid-template-columns:1fr 1fr}
- figcaption,.band figure:first-child figcaption{padding:10px 10px 22px 24px;font-size:13px}
+ figcaption,.band figure:first-child figcaption{padding:10px 10px 22px 24px;font-size:14.5px}
  .band figure:nth-child(even) figcaption{padding:10px 24px 22px 0}
  section{padding-top:42px}
  section+section{padding-top:64px}
@@ -102,7 +102,7 @@ footer{padding:clamp(96px,9vw,144px) var(--m) 44px;font-size:16px;color:var(--so
   <p class="lead">Few forces shape public health as profoundly&#8288;—yet as quietly&#8288;—as stigma. I am a health economics researcher and youth mental health advocate.</p>
   <p>My research examines how determinants such as discrimination and bias affect psychological well-being, and my policy work focuses on dismantling these barriers through both structural and attitudinal reform. Most recently, my efforts specifically center young men&#8288;—their mental health, its inextricable connection to stigma, and the mediating role of online platforms.</p>
   <p>My advocacy has taken me from my local school district to the California State Capitol, and into national and international media.</p>
-  <p>I am a senior at Mt. Everest Academy and am earning an associate degree in Applied Mathematics at San Diego Mesa College.</p>
+  <p>I am a senior at Mt. Everest Academy and am earning an Associate of Arts in Applied Mathematics at San Diego Mesa College.</p>
  </div>
 </div>
 <div class="band">
